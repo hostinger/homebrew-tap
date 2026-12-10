@@ -5,13 +5,13 @@
 class HostingerMail < Formula
   desc "Hostinger Mail API CLI"
   homepage "https://www.hostinger.com"
-  version "1.11.0"
+  version "1.15.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/hostinger/mail-api-cli/releases/download/v1.11.0/hostinger-mail-1.11.0-darwin-amd64.tar.gz"
-      sha256 "337b9f66a0e687bd38d1ef8748754f63648cf05444b8c13cf4eb1e469e5420f9"
+      url "https://github.com/hostinger/mail-api-cli/releases/download/v1.15.0/hostinger-mail-1.15.0-darwin-amd64.tar.gz"
+      sha256 "9708b807713757249932cc7ecde36788ac15f34ab55f91534dbc6d32a918fd57"
 
       define_method(:install) do
         bin.install "hostinger-mail"
@@ -22,8 +22,8 @@ class HostingerMail < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/hostinger/mail-api-cli/releases/download/v1.11.0/hostinger-mail-1.11.0-darwin-arm64.tar.gz"
-      sha256 "ff89b4c3cd7968598ee148df40bd749bfe88aa4a264e84d95488898be169e0d1"
+      url "https://github.com/hostinger/mail-api-cli/releases/download/v1.15.0/hostinger-mail-1.15.0-darwin-arm64.tar.gz"
+      sha256 "995ecd8e0468b40ee4065afc1ff8c95512affd5cc05c677b706e0995634438e9"
 
       define_method(:install) do
         bin.install "hostinger-mail"
@@ -37,8 +37,8 @@ class HostingerMail < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/hostinger/mail-api-cli/releases/download/v1.11.0/hostinger-mail-1.11.0-linux-amd64.tar.gz"
-      sha256 "a33c220c2cc9d41297a28733627bde69169ea2cca3773bf24d85dce41bda26f1"
+      url "https://github.com/hostinger/mail-api-cli/releases/download/v1.15.0/hostinger-mail-1.15.0-linux-amd64.tar.gz"
+      sha256 "bfa8471752bc290894fc63eea5018f88c53383dd4eab9a4a97f32293971e4bab"
       define_method(:install) do
         bin.install "hostinger-mail"
         bash_completion.install "completions/hostinger-mail.bash" => "hostinger-mail"
@@ -48,8 +48,8 @@ class HostingerMail < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/hostinger/mail-api-cli/releases/download/v1.11.0/hostinger-mail-1.11.0-linux-arm64.tar.gz"
-      sha256 "deb5c5c928978d3f1c5c191d91be4881961f81bdfc46ae47b0abc47ccd4d0060"
+      url "https://github.com/hostinger/mail-api-cli/releases/download/v1.15.0/hostinger-mail-1.15.0-linux-arm64.tar.gz"
+      sha256 "06808ba8554fb5d6e0b09d7b727550fe7ab88844518d07925c5dcc1a8ceac03a"
       define_method(:install) do
         bin.install "hostinger-mail"
         bash_completion.install "completions/hostinger-mail.bash" => "hostinger-mail"
