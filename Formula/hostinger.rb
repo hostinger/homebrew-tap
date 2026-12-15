@@ -5,13 +5,13 @@
 class Hostinger < Formula
   desc "Hostinger API CLI"
   homepage "https://www.hostinger.com"
-  version "9.8.4"
+  version "9.9.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/hostinger/api-cli/releases/download/v9.8.4/hostinger-9.8.4-darwin-amd64.tar.gz"
-      sha256 "808a577e0e674459bf72ddeab4042c9912c3dd7183378624b39c8db96e5f9a67"
+      url "https://github.com/hostinger/api-cli/releases/download/v9.9.0/hostinger-9.9.0-darwin-amd64.tar.gz"
+      sha256 "fe1ff0ee39a6877960828f0665feaf20ced678d24745b81e765638048143adbb"
 
       define_method(:install) do
         bin.install "hostinger"
@@ -22,8 +22,8 @@ class Hostinger < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/hostinger/api-cli/releases/download/v9.8.4/hostinger-9.8.4-darwin-arm64.tar.gz"
-      sha256 "51d9bd6fbeb6732c0acb4947d4907e016f5a551ce3f31b29d24b0a7f77faec20"
+      url "https://github.com/hostinger/api-cli/releases/download/v9.9.0/hostinger-9.9.0-darwin-arm64.tar.gz"
+      sha256 "324eaf8018546dfc3bdd5e30754068074774ae75cb028e9834195ca6942903e2"
 
       define_method(:install) do
         bin.install "hostinger"
@@ -37,8 +37,8 @@ class Hostinger < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/hostinger/api-cli/releases/download/v9.8.4/hostinger-9.8.4-linux-amd64.tar.gz"
-      sha256 "02de659ff77b9021fc407a58c80362a0f50b6a6788793b580aeb788d366afb37"
+      url "https://github.com/hostinger/api-cli/releases/download/v9.9.0/hostinger-9.9.0-linux-amd64.tar.gz"
+      sha256 "f72b391302d267b62205fdb76af04151df05889f0cad27c584ea7059183e2bef"
       define_method(:install) do
         bin.install "hostinger"
         bash_completion.install "completions/hostinger.bash" => "hostinger"
@@ -48,8 +48,8 @@ class Hostinger < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/hostinger/api-cli/releases/download/v9.8.4/hostinger-9.8.4-linux-arm64.tar.gz"
-      sha256 "7642106763227ce813a7a4ec9e9c5322859e31229d4455ba56430a212c0ef868"
+      url "https://github.com/hostinger/api-cli/releases/download/v9.9.0/hostinger-9.9.0-linux-arm64.tar.gz"
+      sha256 "f628b3889ffa3eb90be16344841c87b28a3d226b75fcb29f565d3129455679b0"
       define_method(:install) do
         bin.install "hostinger"
         bash_completion.install "completions/hostinger.bash" => "hostinger"
